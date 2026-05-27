@@ -1,0 +1,19 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+.env
+
+# Logs and Binaries
+backend/ai_debug.log
+backend/stockfish.exe
+*.pgn
+
+# OS
+.DS_Store
+Thumbs.db
